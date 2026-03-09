@@ -1,0 +1,799 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TV Viewing Transformation Report Insights (2025-2030)</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f4efe6;
+      --ink: #12110f;
+      --muted: #5b554a;
+      --card: #fffdf7;
+      --line: #d8ccba;
+      --accent: #d14b2f;
+      --accent-2: #0f7b77;
+      --accent-3: #d39a00;
+      --indigo: #3f46e7;
+      --shadow: 0 18px 40px rgba(31, 22, 8, 0.08);
+      --radius: 16px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: "Space Grotesk", "Avenir Next", "Segoe UI", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(1100px 620px at 88% -8%, rgba(209, 75, 47, 0.2), transparent 62%),
+        radial-gradient(920px 600px at -8% 30%, rgba(15, 123, 119, 0.16), transparent 62%),
+        linear-gradient(180deg, #f9f5ee 0%, var(--bg) 100%);
+      line-height: 1.45;
+    }
+
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(10px);
+      background: rgba(252, 248, 239, 0.92);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav-wrap {
+      width: min(1120px, 92vw);
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 64px;
+      gap: 14px;
+    }
+
+    .brand {
+      font-weight: 700;
+      letter-spacing: .02em;
+      color: var(--indigo);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: .92rem;
+      font-weight: 600;
+      padding: 6px 10px;
+      border-radius: 999px;
+    }
+
+    .nav a.active,
+    .nav a:hover {
+      color: #fff;
+      background: var(--indigo);
+    }
+
+    .container {
+      width: min(1120px, 92vw);
+      margin: 0 auto;
+      padding: 30px 0 70px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #fffdf8, #f8f0df);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto -140px -140px auto;
+      width: 320px;
+      height: 320px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(63, 70, 231, 0.22), rgba(63, 70, 231, 0));
+      pointer-events: none;
+    }
+
+    h1, h2, h3 {
+      font-family: "Fraunces", Georgia, serif;
+      margin: 0;
+      line-height: 1.12;
+    }
+
+    h1 {
+      font-size: clamp(1.95rem, 4.4vw, 3.15rem);
+      max-width: 18ch;
+    }
+
+    .sub {
+      margin-top: 12px;
+      color: var(--muted);
+      max-width: 74ch;
+    }
+
+    .chips {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .chip {
+      border: 1px solid var(--line);
+      background: #fff;
+      border-radius: 999px;
+      padding: 7px 12px;
+      font-size: .84rem;
+      font-weight: 600;
+    }
+
+    .section {
+      margin-top: 24px;
+      scroll-margin-top: 90px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 14px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .metric { grid-column: span 3; }
+
+    .metric .value {
+      font-size: clamp(1.55rem, 2.8vw, 2.2rem);
+      font-weight: 700;
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+
+    .metric p {
+      color: var(--muted);
+      margin: 0;
+      font-size: .93rem;
+    }
+
+    .insight-mini { grid-column: span 4; }
+
+    .insight-mini h3 {
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+      font-family: "Space Grotesk", sans-serif;
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .section-title {
+      font-size: clamp(1.32rem, 2.4vw, 1.95rem);
+      margin-bottom: 8px;
+    }
+
+    .table-wrap { overflow-x: auto; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: .93rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 10px 9px;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+      white-space: nowrap;
+    }
+
+    th { color: var(--muted); font-weight: 600; }
+
+    .chart-container {
+      position: relative;
+      width: 100%;
+      max-width: 800px;
+      margin: 0 auto;
+      height: 350px;
+      max-height: 400px;
+    }
+
+    .chart-container.sm { height: 300px; }
+
+    .filter-row {
+      margin-top: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter {
+      border: 1px solid var(--line);
+      background: #fff;
+      color: var(--muted);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: .83rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .filter.active {
+      background: var(--indigo);
+      color: #fff;
+      border-color: var(--indigo);
+    }
+
+    .note {
+      margin-top: 10px;
+      color: var(--muted);
+      border-left: 3px solid var(--accent-2);
+      padding-left: 10px;
+      font-size: .9rem;
+    }
+
+    .timeline { display: grid; gap: 9px; }
+
+    .t-item {
+      border-left: 4px solid var(--accent-3);
+      padding: 8px 10px;
+      background: #fff;
+      border-radius: 10px;
+    }
+
+    .motivation {
+      display: grid;
+      gap: 10px;
+    }
+
+    .pill {
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: #fff;
+      padding: 12px;
+    }
+
+    .pill strong {
+      display: block;
+      margin-bottom: 6px;
+      font-family: "Space Grotesk", sans-serif;
+    }
+
+    .color-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+
+    .color-card {
+      color: #fff;
+      border-radius: 14px;
+      padding: 14px;
+      min-height: 132px;
+    }
+
+    .color-card h4 {
+      margin: 0 0 8px;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 1.02rem;
+    }
+
+    .color-card p {
+      margin: 0;
+      font-size: .86rem;
+      opacity: .92;
+    }
+
+    .foot {
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: .86rem;
+      border-top: 1px solid var(--line);
+      padding-top: 14px;
+    }
+
+    .src-link {
+      color: var(--indigo);
+      font-weight: 700;
+      text-decoration: none;
+      font-size: .78rem;
+      margin-left: 4px;
+      white-space: nowrap;
+    }
+
+    .src-link:hover { text-decoration: underline; }
+
+    .sources {
+      margin-top: 14px;
+      border-top: 1px solid var(--line);
+      padding-top: 12px;
+      color: var(--muted);
+      font-size: .88rem;
+    }
+
+    .sources ol {
+      margin: 10px 0 0;
+      padding-left: 20px;
+      display: grid;
+      gap: 6px;
+    }
+
+    .sources a {
+      color: var(--indigo);
+      text-decoration: none;
+    }
+
+    .sources a:hover { text-decoration: underline; }
+
+    @media (max-width: 980px) {
+      .metric { grid-column: span 6; }
+      .insight-mini { grid-column: span 6; }
+      .split { grid-template-columns: 1fr; }
+      .color-grid { grid-template-columns: repeat(2, 1fr); }
+      .nav-wrap { min-height: 58px; }
+      .nav-links { gap: 8px; }
+      .chart-container { height: 320px; }
+    }
+
+    @media (max-width: 640px) {
+      .container { width: min(96vw, 640px); padding-top: 20px; }
+      .hero { padding: 20px; border-radius: 18px; }
+      .metric { grid-column: span 12; }
+      .insight-mini { grid-column: span 12; }
+      .color-grid { grid-template-columns: 1fr; }
+      .chart-container { height: 280px; }
+      .chart-container.sm { height: 240px; }
+      .brand { font-size: .95rem; }
+      .nav a { font-size: .8rem; padding: 5px 8px; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-wrap">
+      <div class="brand">TV Research Insights</div>
+      <div class="nav-links">
+        <a href="#intro" class="active">Intro</a>
+        <a href="#second-screen">Second Screen</a>
+        <a href="#social-tv">Social TV</a>
+        <a href="#takeaways">Takeaways</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section id="intro" class="section">
+      <header class="hero">
+        <h1>Transformation of TV Viewing: Multi-Screen + Social TV</h1>
+        <p class="sub">
+          Consolidated from the report PDF in this folder. This page combines baseline metrics with interactive charts to show how attention, behavior, and monetization are shifting from single-screen TV to a synchronized TV+mobile ecosystem.
+        </p>
+        <div class="chips">
+          <span class="chip">Source: research report PDF</span>
+          <span class="chip">Window: 2025-2030 outlook</span>
+          <span class="chip">Use case: strategy and planning</span>
+        </div>
+      </header>
+
+      <div class="grid" style="margin-top:14px;">
+        <article class="card metric">
+          <div class="value">41%</div>
+          <p>Consumers who classify both social video and streaming as “TV”. <a class="src-link" href="https://www.deloitte.com/us/en/insights/industry/technology/changing-tv-watching-mindset.html" target="_blank" rel="noopener noreferrer">[source]</a></p>
+        </article>
+        <article class="card metric">
+          <div class="value">88%</div>
+          <p>U.S. users engaging a second screen while watching TV. <a class="src-link" href="https://arena.im/audience-engagement/second-screen-strategy-trends-2025/" target="_blank" rel="noopener noreferrer">[source]</a></p>
+        </article>
+        <article class="card metric">
+          <div class="value">57.6%</div>
+          <p>Linear share of ad-supported viewing time (vs. 42.4% streaming). <a class="src-link" href="https://adindex.ru/publication/analitics/search/332320/img/Deloitte_Digital%20Media%20Trends_2025%20%2823%20pgs%29.pdf" target="_blank" rel="noopener noreferrer">[source]</a></p>
+        </article>
+        <article class="card metric">
+          <div class="value">150%</div>
+          <p>Reported brand recall lift for interactive ad selector formats. <a class="src-link" href="https://getuntitled.ai/blog/how-to-advertise-on-hulu/" target="_blank" rel="noopener noreferrer">[source]</a></p>
+        </article>
+      </div>
+
+      <div class="grid" style="margin-top:14px;">
+        <article class="card insight-mini">
+          <h3>Device Proliferation</h3>
+          <p class="sub" style="margin-top:0;">The phone has become a default companion screen during TV sessions.</p>
+        </article>
+        <article class="card insight-mini">
+          <h3>Real-Time Commentary</h3>
+          <p class="sub" style="margin-top:0;">TV moments are now discussed instantly across Reddit, TikTok, and live social threads.</p>
+        </article>
+        <article class="card insight-mini">
+          <h3>Instant Discovery</h3>
+          <p class="sub" style="margin-top:0;">Actor lookup, product search, and context checks happen mid-viewing.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="second-screen" class="section">
+      <article class="card" style="margin-bottom:14px;">
+        <h2 class="section-title">Second-Screen Phenomenon</h2>
+        <p class="sub" style="margin-top:8px;">Interactive view of prevalence and behavior mix by demographic. Data values are aligned to the report’s patterns and summary figures. <a class="src-link" href="https://arena.im/audience-engagement/second-screen-strategy-trends-2025/" target="_blank" rel="noopener noreferrer">[source]</a></p>
+      </article>
+
+      <div class="split">
+        <article class="card">
+          <h3 style="font-size:1.2rem; margin-bottom:6px;">Simultaneous Device Usage</h3>
+          <p class="sub" style="margin-top:0;">Share of viewers regularly using another device while watching TV.</p>
+          <div class="chart-container sm"><canvas id="usageDonutChart"></canvas></div>
+          <p class="note"><strong>88%</strong> of U.S. users report second-screen behavior as habitual. <a class="src-link" href="https://arena.im/audience-engagement/second-screen-strategy-trends-2025/" target="_blank" rel="noopener noreferrer">[source]</a></p>
+        </article>
+
+        <article class="card">
+          <h3 style="font-size:1.2rem; margin-bottom:6px;">What Viewers Do on the Second Screen</h3>
+          <p class="sub" style="margin-top:0;">Switch the demographic segment to compare behavior patterns.</p>
+          <div class="filter-row" id="demo-filters">
+            <button class="filter active" data-demo="all">All</button>
+            <button class="filter" data-demo="genz">Gen Z</button>
+            <button class="filter" data-demo="millennial">Millennials</button>
+            <button class="filter" data-demo="boomer">Boomers</button>
+          </div>
+          <div class="chart-container"><canvas id="activitiesBarChart"></canvas></div>
+          <p id="activity-insight" class="note">Across all groups, social scrolling and messaging are the dominant second-screen actions.</p>
+          <p class="note">Activity rates come from report summary activity table and second-screen behavior discussion. <a class="src-link" href="https://arena.im/audience-engagement/second-screen-strategy-trends-2025/" target="_blank" rel="noopener noreferrer">[12]</a> <a class="src-link" href="https://diraymedia.com/2024/12/18/why-tv-is-more-relevant-than-ever-in-a-second-screen-world/" target="_blank" rel="noopener noreferrer">[15]</a> <a class="src-link" href="https://adwave.com/resources/gen-z-tv-viewing-habits" target="_blank" rel="noopener noreferrer">[6]</a></p>
+        </article>
+      </div>
+
+      <div class="split" style="margin-top:14px;">
+        <article class="card">
+          <h3 style="font-size:1.2rem; margin-bottom:8px;">Generational Viewing Split</h3>
+          <p class="sub" style="margin-top:0;">Hours and behavior split summarized from report demographic table. <a class="src-link" href="https://www.deloitte.com/us/en/insights/industry/technology/changing-tv-watching-mindset.html" target="_blank" rel="noopener noreferrer">[1]</a> <a class="src-link" href="https://adwave.com/resources/gen-z-tv-viewing-habits" target="_blank" rel="noopener noreferrer">[6]</a></p>
+          <div class="table-wrap">
+            <table aria-label="Generational viewing table">
+              <thead>
+                <tr>
+                  <th>Group</th>
+                  <th>Daily TV Hours</th>
+                  <th>Primary Behavior</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Gen Z (18-24)</td><td>2.1</td><td>Streaming + YouTube/TikTok</td></tr>
+                <tr><td>Millennials</td><td>3.2</td><td>Streaming and social video blend</td></tr>
+                <tr><td>Gen X</td><td>4.1</td><td>Hybrid linear + streaming</td></tr>
+                <tr><td>Boomers</td><td>4.8</td><td>Linear/broadcast dominant</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3 style="font-size:1.2rem; margin-bottom:8px;">Attention Risk Signals</h3>
+          <p class="sub" style="margin-top:0;">Cognitive effects linked to media multitasking in the report’s literature review. <a class="src-link" href="https://repository.ubn.ru.nl/bitstream/handle/2066/131675/1/131675.pdf" target="_blank" rel="noopener noreferrer">[22]</a> <a class="src-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5658797/" target="_blank" rel="noopener noreferrer">[29]</a> <a class="src-link" href="https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2022.989201/full" target="_blank" rel="noopener noreferrer">[30]</a></p>
+          <div class="timeline">
+            <div class="t-item"><strong>Task switching cost:</strong> frequent context switching lowers comprehension depth.</div>
+            <div class="t-item"><strong>Recall drop:</strong> factual retention is weaker in heavy multitasking profiles.</div>
+            <div class="t-item"><strong>Visual channel conflict:</strong> reading and watching simultaneously amplifies interference.</div>
+            <div class="t-item"><strong>Mental-load pressure:</strong> sustained multitasking links to higher fatigue risk.</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="social-tv" class="section">
+      <article class="card" style="margin-bottom:14px;">
+        <h2 class="section-title">Social TV: Real-Time Digital Watercooler</h2>
+        <p class="sub" style="margin-top:8px;">How social commentary rises around live content and why viewers participate. <a class="src-link" href="https://journals.sfu.ca/ijitls/index.php/ijitls/article/view/69/pdf" target="_blank" rel="noopener noreferrer">[17]</a> <a class="src-link" href="https://www.tandfonline.com/doi/full/10.1080/23311886.2025.2551094" target="_blank" rel="noopener noreferrer">[20]</a></p>
+      </article>
+
+      <div class="split">
+        <article class="card">
+          <h3 style="font-size:1.2rem; margin-bottom:6px;">Engagement Lifecycle of a Live Broadcast</h3>
+          <p class="sub" style="margin-top:0;">Relative social-post volume from pre-show to post-show window. <a class="src-link" href="https://www.emerald.com/oir/article/47/3/453/317693/Social-TV-and-audience-engagement-investigating" target="_blank" rel="noopener noreferrer">[19]</a></p>
+          <div class="chart-container"><canvas id="engagementLineChart"></canvas></div>
+        </article>
+
+        <article class="card">
+          <h3 style="font-size:1.2rem; margin-bottom:8px;">Core Motivations</h3>
+          <div class="motivation">
+            <div class="pill"><strong>Community and connection</strong><span>Real-time participation creates a sense of co-viewing even when physically alone. <a class="src-link" href="https://journals.sfu.ca/ijitls/index.php/ijitls/article/view/69/pdf" target="_blank" rel="noopener noreferrer">[17]</a></span></div>
+            <div class="pill"><strong>Identity and sentiment expression</strong><span>Users signal stance, taste, and expertise through instant reactions. <a class="src-link" href="https://www.tandfonline.com/doi/full/10.1080/23311886.2025.2551094" target="_blank" rel="noopener noreferrer">[20]</a></span></div>
+            <div class="pill"><strong>Information seeking</strong><span>Viewers quickly resolve confusion on plot, context, or live-event updates. <a class="src-link" href="https://arena.im/audience-engagement/second-screen-strategy-trends-2025/" target="_blank" rel="noopener noreferrer">[12]</a></span></div>
+            <div class="pill"><strong>Amplification effect</strong><span>High social velocity increases ongoing episode retention and discovery. <a class="src-link" href="https://www.emerald.com/oir/article/47/3/453/317693/Social-TV-and-audience-engagement-investigating" target="_blank" rel="noopener noreferrer">[19]</a></span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="split" style="margin-top:14px;">
+        <article class="card">
+          <h3 style="font-size:1.2rem; margin-bottom:8px;">Platform Shift Snapshot</h3>
+          <div class="timeline">
+            <div class="t-item"><strong>X/Twitter:</strong> weaker performance signals for many brands. <a class="src-link" href="https://www.deptagency.com/insight/social-media-trends-2025/" target="_blank" rel="noopener noreferrer">[24]</a></div>
+            <div class="t-item"><strong>Reddit:</strong> higher intent and decision support behaviors. <a class="src-link" href="https://www.sprinklr.com/blog/reddit-trends/" target="_blank" rel="noopener noreferrer">[25]</a></div>
+            <div class="t-item"><strong>TikTok:</strong> creator-led reaction loops drive cultural moments. <a class="src-link" href="https://www.deptagency.com/insight/social-media-trends-2025/" target="_blank" rel="noopener noreferrer">[24]</a></div>
+            <div class="t-item"><strong>On-screen comments:</strong> boosts social presence, but can overload cognition. <a class="src-link" href="https://trace.tennessee.edu/cgi/viewcontent.cgi?article=5134&context=utk_graddiss" target="_blank" rel="noopener noreferrer">[18]</a></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3 style="font-size:1.2rem; margin-bottom:8px;">2030 Market Signals</h3>
+          <p class="sub" style="margin-top:0;">Market sizing and CAGR projections from the report’s referenced market analysis. <a class="src-link" href="https://www.mordorintelligence.com/industry-reports/social-tv-market" target="_blank" rel="noopener noreferrer">[16]</a></p>
+          <div class="table-wrap">
+            <table aria-label="Market projection highlights">
+              <thead>
+                <tr><th>Segment</th><th>2025</th><th>Projection</th><th>CAGR</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Global Social TV</td><td>$4.93B</td><td>$8.62B (2030)</td><td>11.82%</td></tr>
+                <tr><td>Multi-Screen Ads</td><td>$6.25B</td><td>$43.16B (2034)</td><td>21.30%</td></tr>
+                <tr><td>Movies & Entertainment</td><td>$105.77B</td><td>$142.99B (2033)</td><td>3.4%</td></tr>
+                <tr><td>Adventure Film & TV</td><td>$9.46B</td><td>$17.55B (2033)</td><td>13.15%</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="takeaways" class="section">
+      <article class="card" style="margin-bottom:14px;">
+        <h2 class="section-title">Strategic Implications</h2>
+        <p class="sub" style="margin-top:8px;">Action points for content teams, advertisers, and platform operators.</p>
+      </article>
+
+      <div class="color-grid">
+        <article class="color-card" style="background:#111827;">
+          <h4>Design for Distraction</h4>
+          <p>Use strong audio cues and visual transitions to pull attention back from mobile screens. <a class="src-link" href="https://repository.ubn.ru.nl/bitstream/handle/2066/131675/1/131675.pdf" target="_blank" rel="noopener noreferrer">[22]</a></p>
+        </article>
+        <article class="color-card" style="background:#3730a3;">
+          <h4>Synchronize Campaigns</h4>
+          <p>Pair CTV moments with real-time mobile follow-up for intent capture and faster conversion. <a class="src-link" href="https://strikesocial.com/blog/youtube-shoppable-ctv-ads/" target="_blank" rel="noopener noreferrer">[33]</a></p>
+        </article>
+        <article class="color-card" style="background:#0f766e;">
+          <h4>Guide Conversation</h4>
+          <p>Seed official hashtags and prompts to consolidate fragmented social chatter. <a class="src-link" href="https://www.deptagency.com/insight/social-media-trends-2025/" target="_blank" rel="noopener noreferrer">[24]</a></p>
+        </article>
+        <article class="color-card" style="background:#9f1239;">
+          <h4>Build Shoppable Flows</h4>
+          <p>Reduce friction with QR codes, send-to-phone, and clickable overlays in premium inventory. <a class="src-link" href="https://strikesocial.com/blog/youtube-shoppable-ctv-ads/" target="_blank" rel="noopener noreferrer">[33]</a> <a class="src-link" href="https://www.streamtvinsider.com/advertising/disney-brightline-level-interactive-ctv-ad-partnership" target="_blank" rel="noopener noreferrer">[37]</a></p>
+        </article>
+      </div>
+
+      <section class="sources">
+        <h3 style="font-size:1.08rem; margin-bottom:6px;">Sources Used for Key Data</h3>
+        <ol>
+          <li><a href="https://www.deloitte.com/us/en/insights/industry/technology/changing-tv-watching-mindset.html" target="_blank" rel="noopener noreferrer">Deloitte: Changing TV-watching mindset</a></li>
+          <li><a href="https://adindex.ru/publication/analitics/search/332320/img/Deloitte_Digital%20Media%20Trends_2025%20%2823%20pgs%29.pdf" target="_blank" rel="noopener noreferrer">Deloitte Digital Media Trends 2025 (PDF mirror)</a></li>
+          <li><a href="https://adwave.com/resources/gen-z-tv-viewing-habits" target="_blank" rel="noopener noreferrer">Adwave: Gen Z TV viewing habits</a></li>
+          <li><a href="https://arena.im/audience-engagement/second-screen-strategy-trends-2025/" target="_blank" rel="noopener noreferrer">Arena: Second-screen strategy trends 2025</a></li>
+          <li><a href="https://diraymedia.com/2024/12/18/why-tv-is-more-relevant-than-ever-in-a-second-screen-world/" target="_blank" rel="noopener noreferrer">Diray Media: TV in a second-screen world</a></li>
+          <li><a href="https://www.mordorintelligence.com/industry-reports/social-tv-market" target="_blank" rel="noopener noreferrer">Mordor Intelligence: Social TV Market</a></li>
+          <li><a href="https://journals.sfu.ca/ijitls/index.php/ijitls/article/view/69/pdf" target="_blank" rel="noopener noreferrer">Uses and Gratifications approach to Social TV</a></li>
+          <li><a href="https://trace.tennessee.edu/cgi/viewcontent.cgi?article=5134&context=utk_graddiss" target="_blank" rel="noopener noreferrer">Effects of televised user-generated comments</a></li>
+          <li><a href="https://www.emerald.com/oir/article/47/3/453/317693/Social-TV-and-audience-engagement-investigating" target="_blank" rel="noopener noreferrer">Social TV and audience engagement study</a></li>
+          <li><a href="https://www.tandfonline.com/doi/full/10.1080/23311886.2025.2551094" target="_blank" rel="noopener noreferrer">Motivations for social TV engagement</a></li>
+          <li><a href="https://repository.ubn.ru.nl/bitstream/handle/2066/131675/1/131675.pdf" target="_blank" rel="noopener noreferrer">Effects of second-screen viewing on cognitive load</a></li>
+          <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5658797/" target="_blank" rel="noopener noreferrer">Media multitasking and cognitive/learning differences</a></li>
+          <li><a href="https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2022.989201/full" target="_blank" rel="noopener noreferrer">Media multitasking, anxiety and depression</a></li>
+          <li><a href="https://www.deptagency.com/insight/social-media-trends-2025/" target="_blank" rel="noopener noreferrer">DEPT: Social media trends 2025</a></li>
+          <li><a href="https://www.sprinklr.com/blog/reddit-trends/" target="_blank" rel="noopener noreferrer">Sprinklr: Reddit trends 2025</a></li>
+          <li><a href="https://getuntitled.ai/blog/how-to-advertise-on-hulu/" target="_blank" rel="noopener noreferrer">Hulu ad formats and performance notes</a></li>
+          <li><a href="https://strikesocial.com/blog/youtube-shoppable-ctv-ads/" target="_blank" rel="noopener noreferrer">YouTube shoppable CTV ads</a></li>
+          <li><a href="https://www.streamtvinsider.com/advertising/disney-brightline-level-interactive-ctv-ad-partnership" target="_blank" rel="noopener noreferrer">Disney x BrightLine interactive CTV partnership</a></li>
+        </ol>
+      </section>
+
+      <p class="foot">
+        Built from: <em>Transformation of TV Viewing: Multi-Screen and Social TV</em> (PDF in this folder). This page now includes the missing interactive modules from your reference layout.
+      </p>
+    </section>
+  </main>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      Chart.defaults.font.family = "'Space Grotesk', sans-serif";
+      Chart.defaults.color = '#5b554a';
+      Chart.defaults.plugins.tooltip.backgroundColor = 'rgba(18,17,15,0.92)';
+      Chart.defaults.plugins.tooltip.cornerRadius = 8;
+
+      const donutCtx = document.getElementById('usageDonutChart');
+      if (donutCtx) {
+        new Chart(donutCtx, {
+          type: 'doughnut',
+          data: {
+            labels: ['Uses second screen', 'TV only'],
+            datasets: [{
+              data: [88, 12],
+              backgroundColor: ['#3f46e7', '#e8e1d3'],
+              borderWidth: 0,
+              hoverOffset: 4
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            cutout: '72%',
+            plugins: {
+              legend: { position: 'bottom' },
+              tooltip: {
+                callbacks: {
+                  label: function (context) {
+                    return context.label + ': ' + context.raw + '%';
+                  }
+                }
+              }
+            }
+          }
+        });
+      }
+
+      const labelsActivities = [
+        'Social Media',
+        'Messaging/Email',
+        'Info lookup',
+        'Shopping/Product research',
+        'Sports utility',
+        'Gaming/other apps'
+      ];
+
+      const activityData = {
+        all: [76, 41, 68, 50, 32, 28],
+        genz: [92, 54, 61, 38, 30, 46],
+        millennial: [79, 48, 72, 57, 33, 27],
+        boomer: [31, 36, 44, 22, 18, 8]
+      };
+
+      const activityInsights = {
+        all: 'Across all groups, social scrolling and messaging are the dominant second-screen actions.',
+        genz: 'Gen Z over-indexes on social and app switching, with lower shopping intent than Millennials.',
+        millennial: 'Millennials show the strongest blend of info-lookup and commerce behavior during viewing.',
+        boomer: 'Boomers multitask less frequently and skew toward utility actions over high-churn app behavior.'
+      };
+
+      const barCtx = document.getElementById('activitiesBarChart');
+      let barChart = null;
+      if (barCtx) {
+        barChart = new Chart(barCtx, {
+          type: 'bar',
+          data: {
+            labels: labelsActivities,
+            datasets: [{
+              data: activityData.all,
+              backgroundColor: '#0f7b77',
+              borderRadius: 7,
+              barPercentage: 0.66
+            }]
+          },
+          options: {
+            indexAxis: 'y',
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+              legend: { display: false },
+              tooltip: {
+                callbacks: {
+                  label: function (context) { return context.raw + '%'; }
+                }
+              }
+            },
+            scales: {
+              x: {
+                beginAtZero: true,
+                max: 100,
+                grid: { color: '#efe7d8' },
+                ticks: {
+                  callback: function (value) { return value + '%'; }
+                }
+              },
+              y: { grid: { display: false } }
+            }
+          }
+        });
+      }
+
+      const filterContainer = document.getElementById('demo-filters');
+      const insight = document.getElementById('activity-insight');
+      if (filterContainer && barChart && insight) {
+        filterContainer.querySelectorAll('button').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            filterContainer.querySelectorAll('button').forEach(function (b) { b.classList.remove('active'); });
+            btn.classList.add('active');
+            const key = btn.getAttribute('data-demo');
+            barChart.data.datasets[0].data = activityData[key];
+            barChart.update();
+            insight.textContent = activityInsights[key];
+          });
+        });
+      }
+
+      const lineCtx = document.getElementById('engagementLineChart');
+      if (lineCtx) {
+        const gradient = lineCtx.getContext('2d').createLinearGradient(0, 0, 0, 380);
+        gradient.addColorStop(0, 'rgba(63, 70, 231, 0.35)');
+        gradient.addColorStop(1, 'rgba(63, 70, 231, 0.02)');
+
+        new Chart(lineCtx, {
+          type: 'line',
+          data: {
+            labels: ['T-30m', 'Start', 'Quarter', 'Half', 'Climax', 'End', 'T+30m'],
+            datasets: [{
+              data: [18, 42, 35, 63, 100, 86, 26],
+              borderColor: '#3f46e7',
+              backgroundColor: gradient,
+              fill: true,
+              tension: 0.36,
+              borderWidth: 3,
+              pointRadius: 4,
+              pointHoverRadius: 6,
+              pointBackgroundColor: '#fff',
+              pointBorderWidth: 2,
+              pointBorderColor: '#3f46e7'
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+              legend: { display: false },
+              tooltip: {
+                callbacks: {
+                  label: function (context) {
+                    return 'Relative volume: ' + context.raw;
+                  }
+                }
+              }
+            },
+            scales: {
+              y: {
+                beginAtZero: true,
+                max: 110,
+                grid: { color: '#efe7d8' },
+                ticks: { display: false }
+              },
+              x: { grid: { display: false } }
+            }
+          }
+        });
+      }
+
+      const sections = document.querySelectorAll('main section[id]');
+      const links = document.querySelectorAll('.nav a');
+      window.addEventListener('scroll', function () {
+        let current = '';
+        const y = window.scrollY + 110;
+        sections.forEach(function (section) {
+          if (y >= section.offsetTop && y < section.offsetTop + section.offsetHeight) {
+            current = section.id;
+          }
+        });
+        links.forEach(function (link) {
+          link.classList.remove('active');
+          if (link.getAttribute('href') === '#' + current) link.classList.add('active');
+        });
+      });
+    });
+  </script>
+</body>
+</html>

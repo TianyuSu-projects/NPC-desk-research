@@ -1,0 +1,920 @@
+The Evolutionary Transformation of the 
+Television Viewing Experience: A Deep 
+Research Analysis of Multi-Screen 
+Engagement and Social TV Dynamics 
+(2025-2030) 
+
+The contemporary television landscape is no longer defined by the singular, monolithic 
+interaction between a viewer and a cathode-ray or liquid-crystal display. Instead, it has 
+morphed into a sophisticated, multi-dimensional ecosystem characterized by synchronous 
+engagement across various devices, real-time social commentary, and a fundamental shift in 
+the definition of "watching TV".1 As of 2025, the convergence of Connected TV (CTV), social 
+video platforms, and advanced interactive advertising has created a new paradigm where the 
+"primary" screen is merely one component of a larger, integrated entertainment experience.4 
+
+The Strategic Shift: Redefining "Television" in the 
+Digital Age 
+
+The definition of television viewing is undergoing a generational revaluation. Traditionally 
+viewed as the consumption of professionally produced, long-form content on a fixed device, 
+the term "TV" is now applied by nearly 41% of consumers to both social media videos and 
+traditional streaming services.1 This shift is most pronounced among Gen Z and Millennials, who 
+prioritize relevance and authenticity over high production values, often feeling a stronger 
+connection to independent creators than to traditional Hollywood actors.1 
+
+The Fragmentation of Time and Attention 
+
+Television consumption patterns reflect a deep generational divide in both duration and 
+platform preference. While older generations, particularly Boomers, maintain high levels of 
+traditional linear TV consumption, Gen Z has largely abandoned the "appointment viewing" 
+model in favor of social-first platforms like YouTube and TikTok.1 
+
+Demographic 
+Group 
+
+Daily TV 
+Consumption 
+(Hours) 
+
+Primary Platform 
+Preference 
+
+Perception of 
+"Watching TV" 
+
+Gen Z (Ages 18-24) 
+
+2.1 
+
+Streaming (59%), 
+YouTube/TikTok 
+
+Social & Streaming are 
+equal 
+
+Millennials 
+
+3.2 
+
+Streaming & Social 
+Video 
+
+High Social Video 
+engagement 
+
+Gen X 
+
+4.1 
+
+Hybrid Linear & 
+Streaming 
+
+Developing AVOD 
+adoption 
+
+Boomers 
+
+4.8 
+
+Linear 
+(Broadcast/Cable) 
+
+Traditional definition 
+
+Source Data: 1 
+
+The decline in linear TV usage among younger demographics is striking. Only 36% of Gen Z 
+viewers watch more than two hours of TV daily, compared to 73% of Boomers.6 For these 
+digital natives, 43% prefer YouTube and TikTok over any form of traditional television, including 
+premium streaming services like Netflix or Hulu.6 This shift signals a "Reach Challenge" for 
+advertisers who have historically relied on the scale of broadcast television to capture mass 
+audiences.6 
+
+The Persistence and Resilience of Linear TV 
+
+Despite the meteoric rise of streaming, linear television remains a cornerstone of the American 
+household, particularly for live events and community-based information. Approximately 92% 
+of U.S. TV households watched some form of linear programming between late 2022 and 
+2023.8 While the total number of cable and satellite subscribers fell from 63% to 49% over a 
+three-year period, linear TV still accounts for a significant portion of ad-supported viewing 
+time—approximately 57.6% compared to streaming’s 42.4% in early 2025.3 
+
+The resilience of linear TV is largely anchored in its dominance over live sports (41% of 
+subscribers) and live news (43% of subscribers).3 However, as streaming platforms increasingly 
+secure exclusive rights to major sporting events—such as NFL Christmas Day games on Netflix 
+or Formula 1 on Disney+—the traditional moat surrounding linear TV is beginning to erode.4 
+
+The Second-Screen Phenomenon: Multi-Device 
+
+Synchronicity 
+
+The act of "second-screening"—using a secondary device like a smartphone, tablet, or laptop 
+while watching television—has transformed from a distractive behavior into a behavioral 
+standard.12 Current research suggests that 86% of global internet users now engage with 
+another device alongside their primary screen, with this figure rising to 88% in the United 
+States.12 
+
+Functional Taxonomy of Second-Screen Usage 
+
+Viewers do not merely scroll through their phones passively; their second-screen engagement 
+is often a directed extension of their primary viewing experience, driven by social needs, 
+information gaps, or consumer impulses.12 
+
+Activity Type 
+
+Usage Rate 
+
+Primary Motivations and 
+Contexts 
+
+Social Media Engagement 
+
+76% 
+
+Information Retrieval 
+
+68% 
+
+Peer-to-Peer Messaging 
+
+41% 
+
+Real-time discussion, reaction 
+to plot twists, community 
+building 
+
+Looking up actors, athlete 
+stats, plot details, historical 
+context 
+
+Texting friends/family about 
+shared content, private 
+reactions 
+
+Consumer 
+Research/Shopping 
+
+35% - 65% 
+
+Exploring products seen in ads, 
+purchasing items featured in 
+shows 
+
+Sports-Specific Activity 
+
+32% 
+
+Checking real-time stats, 
+alternate angles, fantasy 
+league updates 
+
+Source Data: 12 
+
+The prevalence of information-seeking behavior (68%) highlights a "lean-forward" engagement 
+style where the viewer actively seeks to enrich their understanding of the content.12 However, a 
+notable tension exists: while 88% of Americans use a second screen, only about 7% of viewers 
+use their second screens for content directly related to the program on the primary screen, 
+suggesting that a significant portion of attention is fragmented across disparate tasks.12 
+
+Demographic and Economic Correlates of Multi-Screening 
+
+Multi-screening is not only a generational trend but also an economic indicator. Higher-income 
+households (earning $80K+) show a staggering 90% second-screen engagement rate.15 These 
+viewers are characterized by a high degree of "ad-responsiveness" on their second screens; 
+34% report visiting a brand's website or app immediately after seeing a TV ad, and 30% utilize 
+search engines to research products featured in commercials.15 
+
+For younger demographics (ages 18-34), the integration is even tighter. Over 70% of Gen Z 
+viewers stream content on phones or tablets at least some of the time, making them the first 
+"mobile-first" TV generation.6 This group is also the most likely to turn to social media, gaming, 
+or food delivery apps during commercial breaks, viewing the primary screen as background 
+noise for their more active secondary screen engagement.15 
+
+Social TV: Real-Time Commentary and the Global 
+Living Room 
+
+"Social TV" refers to the integration of social media functionality into the television experience, 
+effectively creating a shared viewing environment that transcends physical location.17 This 
+phenomenon allows otherwise autonomous viewers to connect through shared reactions, a 
+concept defined academically as "perceived co-viewing" or "social presence".18 
+
+Motivations and Gratifications for Social Commentary 
+
+Academic research utilizing the "Uses and Gratifications" (U&G) framework identifies several 
+core drivers for why people post about television in real-time. These motivations range from 
+functional to deeply social.17 
+
+●  Social Interaction and Presence: For many, the second screen facilitates a sense of 
+
+community. Real-time interaction closes the "social distance" between viewers, 
+influencers, and even the content creators themselves.21 Active participation, such as 
+commenting, and passive participation, such as reading others' inputs, both enhance 
+emotional engagement.20 
+
+● 
+
+●  Convenience and Ease of Access: The smartphone acts as an effortless gateway to 
+social hubs like Reddit, TikTok, or Discord, allowing for immediate expression without 
+interrupting the flow of the primary content.12 
+Information Seeking: Viewers use social channels to resolve confusion about complex 
+plotlines or to find real-time updates on live events (e.g., election results or sports 
+injuries).20 
+Identity and Sentiment Expression: Engagement is often driven by the desire to project 
+a specific identity or to support "hedonic" brands—those associated with pleasure and 
+entertainment.20 
+
+● 
+
+The Migration of the Social TV Hub: From X to Reddit and TikTok 
+
+The landscape of real-time television commentary has shifted significantly since 2022. While X 
+(formerly Twitter) was once the "de facto" public square for television discussion, rising toxicity 
+and falling engagement have led to a mass migration toward more community-centric 
+platforms.24 
+
+●  The Decline of X: X has seen a 38% decrease in CPMs and a 54% decline in click-through 
+rates as brands and users pull back due to dissatisfaction with the platform's moderation 
+and atmosphere.24 Marketers are increasingly prioritizing Reddit for social listening and 
+authentic engagement.24 
+
+●  The Rise of Reddit: Reddit is increasingly seen as a hub for "intent-based" engagement. 
+Approximately 88% of users claim that Reddit influences their purchasing decisions, and 
+74% report that the platform helps them decide on a product faster than other social 
+channels.25 Subreddits provide a level of historical context and detail that the ephemeral 
+nature of X cannot match.16 
+
+●  TikTok and the "Era" of Influence: TikTok is used for "cultural immediacy." Trends like "Brat 
+
+Summer" demonstrate how social video can define a cultural "era" rather than just a 
+fleeting moment.24 Real-time influencer marketing on TikTok has become a critical driver 
+for brand success, particularly when creators react to television moments in real-time.24 
+
+The Impact of On-Screen Commentary 
+
+Broadcasters are increasingly experimenting with bringing user-generated comments directly 
+onto the primary screen. Research shows that these on-screen overlays can strengthen 
+perceptions of "socialness" and social presence.18 However, their impact on the viewer's 
+cognitive processing is double-edged: depending on the genre, on-screen comments can 
+either enhance enjoyment by making the experience feel communal or deter cognitive 
+
+processing by overwhelming the viewer's attention.18 
+
+The Cognitive Science of Media Multitasking (MMT) 
+
+While multi-screening offers social and commercial benefits, it imposes a significant "cognitive 
+tax" on the viewer. Media Multitasking (MMT)—the simultaneous engagement with multiple 
+streams of information—has become an active area of psychological and neurological 
+research.27 
+
+Cognitive Load and Recall Interference 
+
+The fundamental challenge of second-screening is that the human brain is generally 
+ill-equipped for true parallel processing. Instead, viewers engage in rapid "task-switching," 
+which increases cognitive load and degrades the quality of information retention.22 
+
+Research Metric 
+
+Impact of High Media Multitasking (HMM) 
+
+Working Memory 
+
+Significant reduction in the ability to hold and 
+process new information. 
+
+Factual Recall 
+
+Comprehension 
+
+Lower recall of news and plot details compared 
+to single-screen viewers. 
+
+Reduced understanding of complex narratives 
+or persuasive arguments. 
+
+Distraction Filtering 
+
+HMMs exhibit a persistent inability to suppress 
+irrelevant environmental stimuli. 
+
+Task-Switching Cost 
+
+Increased time required to "re-focus" on the 
+primary screen after a second-screen interval. 
+
+Source Data: 22 
+
+The "Multiple Resource Theory" suggests that interference is most severe when tasks share 
+sensory channels—for example, reading a social media feed (visual) while watching a subtitled 
+foreign film (visual).22 Studies have shown that second-screen viewing led to a significantly 
+higher cognitive load than single-screen viewing, with this load directly mediating the drop in 
+comprehension of television news.22 
+
+Neuro-Psychological and Behavioral Implications 
+
+Chronic media multitasking is associated with structural and functional changes in the brain, as 
+well as broader mental health outcomes, particularly among adolescents.27 
+
+●  Structural Differences: Heavy media multitaskers (HMMs) have been found to have 
+reduced gray matter volume in the anterior cingulate cortex (ACC), a region vital for 
+cognitive and social-emotional control.29 
+
+●  Mental Health Correlations: Significant positive correlations exist between high MMT and 
+symptoms of anxiety and depression.30 This relationship is often mediated by "attention 
+focusing" and "negative information attention bias," where the constant switching between 
+devices makes it harder for individuals to regulate their emotional responses to digital 
+content.30 
+
+●  Developmental Concerns: Children and adolescents spend an average of six to 7.5 hours 
+on media daily, with 29% of that time spent juggling multiple media streams.27 This ubiquity 
+has raised concerns among educators regarding the impact of MMT on long-term 
+attentional control and impulsivity.29 
+
+Interactive Advertising: Bridging the Screen Divide 
+
+As traditional linear ads lose their "captured" audience, the industry is pivoting toward 
+interactive and multi-screen ad formats that turn the second screen into a conversion tool.15 
+
+The Revolution of Shoppable TV and Connected Ad Suites 
+
+The emergence of "Shoppable TV" is perhaps the most significant monetization trend of 2025. 
+Platforms are leveraging the second screen to close the distance between awareness and 
+action.4 
+
+●  QR Code Integration: By 2024, QR codes in TV ads were projected to reach 99.2 million 
+users. They serve as a frictionless "front door," allowing viewers to land directly on a 
+product page or digital storefront without typing URLs into a remote.15 
+
+●  YouTube Brand Extensions: Google has introduced "Send to Phone" features for CTV ads. 
+When an ad plays on the TV, a prompt appears that allows the viewer to send a link directly 
+to their smartphone, allowing them to shop without interrupting the video on the large 
+screen.33 
+Interactive Ad Selectors: Hulu and other AVOD platforms utilize "Ad Selector" ads, 
+allowing viewers to choose which commercial they want to watch. This interactive format 
+
+● 
+
+has been shown to increase brand recall by 150% and purchase intent by 24% over 
+traditional formats.35 
+
+Strategic Platform Alliances: Disney, Netflix, and Google 
+
+Major streaming entities are building proprietary ad tech stacks to facilitate seamless 
+multi-screen interactions.11 
+
+Platform 
+
+Key Interactive Strategy 
+
+Technologies & Partners 
+
+Netflix 
+
+In-house ad tech, Pause Ads, 
+and interactive mid-rolls 
+using Gen AI. 
+
+Nielsen, DoubleVerify, Trade 
+Desk 
+
+Disney+ / Hulu 
+
+Unified app experience, 
+remote-control enabled 
+clickable ad formats. 
+
+BrightLine, Disney Real-Time 
+Ad Exchange 
+
+"Demand Gen" campaigns 
+pairing CTV storytelling with 
+mobile product feeds. 
+
+Google Merchant Center, GA4 
+integration 
+
+Binge Ads and Interactive 
+Slates targeting 
+multi-episode sessions. 
+
+Disney Ad Manager 
+
+YouTube 
+
+Hulu 
+
+Source Data: 33 
+
+The integration of Disney and BrightLine is particularly notable, as it brings clickable ad 
+formats—including trivia, polls, and product carousels—to premium streaming inventory, 
+including live sports.37 These performance-driven experiences are now available 
+programmatically, allowing for more precise, data-driven targeting.35 
+
+Platform Case Studies: Adapting to the Multi-Screen 
+
+Era 
+
+Netflix: From Passive Streaming to Interactive Community 
+
+Netflix is transitioning from a "lean-back" video library into a "participatory" entertainment 
+ecosystem.36 
+
+●  Social and Gamified Features: In late 2025, Netflix began launching "living room party 
+games" like Boggle Party and Pictionary: Game Night. These games use the TV for the 
+primary board/visuals while players use their smartphones as controllers.40 
+
+●  The Ad Suite and AI Integration: Netflix’s 2026 roadmap includes "Pause Ads" and 
+
+interactive mid-rolls powered by generative AI. These formats will include "second-screen 
+buttons" that blend advertising into the world of the show.10 
+
+●  Live Events as "Social Magnets": Netflix is betting heavily on live sports (NFL Christmas 
+games, WWE Raw) to recreate the "appointment viewing" experience that triggers high 
+social media volume.10 
+
+Disney+ and Hulu: The Unified Ecosystem 
+
+Disney is focusing on a "unified app experience" that streamlines the transition between brands 
+and encourages interactive behavior.11 
+
+● 
+
+Integrated Discovery: The "For You" tab uses updated algorithms to learn user 
+preferences across Disney+, Hulu, and ESPN+, while new badging (e.g., "Season Finale") 
+encourages real-time engagement.38 
+
+●  Advanced Data Collaboration: Disney’s "Compass" data platform provides measurement 
+across the entire ecosystem, allowing advertisers to match their first-party data against 
+Disney’s audience in a secure "clean room" environment.11 
+
+●  The Removal of GroupWatch: In a surprising move, Disney removed its native 
+
+"GroupWatch" feature in late 2023, likely due to cost-cutting or a shift in strategy. This has 
+led to the continued popularity of third-party extensions like Teleparty for users seeking 
+synchronized viewing.41 
+
+YouTube: The "Epicenter of Culture" and TV Dominance 
+
+YouTube has successfully bridged the gap between mobile-first social video and large-screen 
+TV dominance.43 
+
+●  TV Viewership Milestone: YouTube now captures more U.S. television screen time (9.7%) 
+
+than Netflix (7.6%) and has held the top streaming position for over 12 consecutive 
+months.44 
+
+●  Shorts on the Big Screen: Viewership of "Shorts" on connected TVs increased by over 
+100% year-over-year, proving that vertical, social-first content has a viable home in the 
+living room.44 
+
+●  The "YouTube Election": The platform has become the primary hub for political and 
+
+cultural events, with 45 million viewers watching election-related content on YouTube in a 
+single day in 2024.43 
+
+Market Dynamics and the Economic Outlook to 2030 
+
+The financial trajectory of the television and social TV market is defined by rapid digital growth 
+and the need for data-centric monetization.16 
+
+Market Valuations and CAGR Projections 
+
+The market for Social TV and multi-screen advertising is poised for significant expansion as 
+cloud delivery and AI integration become standard.16 
+
+Market Sector 
+
+2025 Market Value 
+
+2030 - 2034 
+Projection 
+
+Estimated CAGR 
+
+Global Social TV 
+Market 
+
+Multi-Screen 
+Advertising 
+
+Smart Toys & 
+Robotics 
+
+Movies & 
+Entertainment 
+
+$4.93 Billion 
+
+$8.62 Billion (2030) 
+
+11.82% 
+
+$6.25 Billion 
+
+$43.16 Billion (2034) 
+
+21.30% 
+
+$21.40 Billion 
+
+$38.20 Billion (2030) 
+
+12.40% 
+
+$105.77 Billion 
+
+$142.99 Billion (2033)  3.4% 
+
+Adventure Film & TV 
+
+$9.46 Billion 
+
+$17.55 Billion (2033) 
+
+13.15% 
+
+Source Data: 16 
+
+Software platforms currently lead the Social TV market with a 55.6% revenue share, while social 
+TV analytics tools—used to track real-time sentiment and watch-time signals—are growing at a 
+
+faster rate of 12.32%.16 Mobile and tablet companion apps are also experiencing rapid growth 
+(12.83% CAGR) as they evolve from simple remotes into complex commerce engines.16 
+
+Future Drivers and Constraints 
+
+The evolution of the TV viewing experience will be shaped by a combination of technological 
+advancement and regulatory oversight.16 
+
+●  Growth Drivers: 
+
+○  AI-Powered Personalization: AI-driven content recommendations are expected to 
+
+add a 2.1% impact to market CAGR.16 
+
+○  The 5G Rollout: High-speed, low-latency connectivity is essential for synchronized 
+
+○ 
+
+multi-screen events and immersive content.16 
+Interactive Storytelling: The "blurring" of watching and playing is expected to create 
+new value pools for publishers and platforms.50 
+
+●  Operational Constraints: 
+
+○  Data Privacy Regulations: Tightening laws in Europe and North America pose a risk 
+
+to cross-device tracking and targeting models (-1.8% CAGR impact).16 
+
+○  Device Fragmentation: The need to support a patchwork of operating systems 
+
+(Tizen, WebOS, Android TV) inflates development costs and slows feature release 
+cycles.16 
+
+○  Content Overload: 61% of consumers struggle with "viewer fatigue," and series 
+completion rates have dropped significantly, suggesting a need for shorter, more 
+engaging content formats.45 
+
+2030 Vision: The Immersive, Gamified, and Diverse 
+Future 
+
+By 2030, video entertainment will be dramatically different from the passive experience of the 
+past century. McKinsey and Accenture experts project a move toward "The Next Normal," 
+defined by three key characteristics.50 
+
+Immersive and Sensory Experiences 
+
+The television will no longer be a flat plane. Through the integration of haptics, augmented 
+reality, and virtual reality, viewers will be able to "occupy the same space" as the story or 
+event.51 Sensory experiences will allow viewers to feel the vibrations of a racetrack or the 
+environment of a narrative world, driven by 5G and elastic compute capabilities.34 
+
+The Blurring of "Watch" and "Play" 
+
+Video games and interactive entertainment are becoming the "general direction of most 
+storytelling".51 The line between watching a show and playing a game will continue to thin, as 
+
+technical components allow for the rendering of realistic worlds and the hosting of billions of 
+simultaneous, real-time events.51 This "gamified" future will encourage communal achievement 
+rather than individual consumption.51 
+
+Hyper-Personalization and Sovereign AI 
+
+AI will shift from a production tool to a creative collaborator. Gen AI will reinvent every stage of 
+the process, from script to screen, potentially addressable to $10 billion of US content spend by 
+2030.49 Content will be "hyper-personalized," with AI tools tailoring adventure narratives or 
+educational programming to individual viewer preferences in real-time.47 "Sovereign AI" will 
+emerge as a critical ecosystem effort, connecting energy, compute, and data to ensure 
+strategic resilience and localized impact in content delivery.52 
+
+Summary and Strategic Outlook 
+
+The analysis of the modern television viewing experience indicates that the "second screen" is 
+not a peripheral accessory but the primary interface for the "lean-forward" viewer. The 
+convergence of television and social media has created a globally synchronized social hub 
+where the act of watching is inseparable from the act of commenting and reacting. 
+
+1.  For Viewers: The experience is becoming more interactive, social, and fragmented. While 
+this offers new forms of community and participation, it imposes a cognitive tax that may 
+lead to viewer fatigue or diminished comprehension.22 
+
+2.  For Marketers: The primary opportunity lies in "synchronization." Brands that treat CTV 
+and mobile as a unified ecosystem—using QR codes, shoppable ads, and interactive 
+formats—are seeing significantly higher recall and conversion rates.15 
+
+3.  For Platforms: The goal is "engagement depth." Integrating social features (wanted by 
+
+55% of consumers) and gamified content will be critical for retaining audiences in an era of 
+overwhelming choice.40 
+
+4.  For Researchers: The future of the field lies in understanding the long-term cognitive and 
+emotional impacts of media multitasking, particularly the structural brain changes and 
+mental health correlations identified in early-stage studies.29 
+
+As we move toward 2030, the television will continue to evolve from a "box in the room" into a 
+portal for immersive, participatory, and hyper-personalized experiences, powered by AI and 
+bound together by the ubiquitous secondary screen. 
+
+Works cited 
+
+1.  Changing TV-watching mindset | Deloitte Insights, accessed March 9, 2026, 
+
+https://www.deloitte.com/us/en/insights/industry/technology/changing-tv-watchin
+g-mindset.html 
+
+2.  2026 Media & Entertainment Industry Outlook | Deloitte Insights, accessed March 
+
+9, 2026, 
+
+https://www.deloitte.com/us/en/insights/industry/technology/technology-media-t
+elecom-outlooks/media-entertainment-industry-outlook.html 
+
+3.  2025 Digital Media Trends | Deloitte Insights - AdIndex.ru, accessed March 9, 
+
+2026, 
+https://adindex.ru/publication/analitics/search/332320/img/Deloitte_Digital%20Me
+dia%20Trends_2025%20%2823%20pgs%29.pdf 
+
+4.  Connected TV is transforming advertising | Nielsen, accessed March 9, 2026, 
+
+https://www.nielsen.com/insights/2025/connected-tv-transforming-advertising-tr
+ends/ 
+
+5.  Interactive Video Ads: How CTV Interactivity Turns Attention into Action - AI 
+
+Digital, accessed March 9, 2026, 
+https://www.aidigital.com/blog/interactive-video-ads 
+
+6.  How much TV do Gen Z watch? (Q4 2025) - Adwave, accessed March 9, 2026, 
+
+https://adwave.com/resources/gen-z-tv-viewing-habits 
+
+7.  Digital media monitor | Deloitte Insights, accessed March 9, 2026, 
+
+https://www.deloitte.com/us/en/insights/industry/technology/digital-media-trends
+-consumption-habits-survey/2025/digital-media-monitor-dashboard.html 
+
+8.  Beyond big data: The audience watching over the air | Nielsen, accessed March 9, 
+
+2026, 
+https://www.nielsen.com/insights/2024/beyond-big-data-the-audience-watching
+-over-the-air/ 
+
+9.  Nielsen's Gauge Report Doesn't Tell The Full Story: February 2025 | TVB, accessed 
+
+March 9, 2026, 
+https://www.tvb.org/wp-content/uploads/2025/03/Nielsen_Gauge_Report_Doesn
+t_Tell_The_Full_Story_Feb2025.pdf 
+
+10. Upfronts 2025: Netflix unveils series of ad formats - Media in Canada, accessed 
+
+March 9, 2026, 
+https://mediaincanada.com/2025/05/16/upfronts-2025-netflix-unveils-series-of-a
+d-formats-alongside-programming/ 
+
+11. Disney and Formula 1 expand "Fuel the Magic" into a full season strategy for 2026, 
+
+accessed March 9, 2026, 
+https://ppc.land/disney-and-formula-1-expand-fuel-the-magic-into-a-full-season
+-strategy-for-2026/ 
+
+12. Second Screen Strategy Stats and Trends for 2025 | Arena, accessed March 9, 
+
+2026, 
+https://arena.im/audience-engagement/second-screen-strategy-trends-2025/ 
+13. Second-screen behaviour now standard, says MTM report - Broadcast Dialogue, 
+
+accessed March 9, 2026, 
+https://broadcastdialogue.com/second-screen-behaviour-now-standard-says-m
+tm-report/ 
+
+14. Content Operations In The Multi-Screen Age: Adapting Content To Multi-Format 
+
+Delivery - The Broadcast Bridge, accessed March 9, 2026, 
+https://www.thebroadcastbridge.com/content/entry/21547/content-operations-in
+-the-multi-screen-age-adapting-content-to-multi-format 
+
+15. Why TV Is More Relevant Than Ever in a Second-Screen World - Diray Media, 
+
+accessed March 9, 2026, 
+https://diraymedia.com/2024/12/18/why-tv-is-more-relevant-than-ever-in-a-seco
+nd-screen-world/ 
+
+16. Social TV Market Size, Share & 2030 Growth Trends Report, accessed March 9, 
+2026, https://www.mordorintelligence.com/industry-reports/social-tv-market 
+17. The influence of personal motivation on using social TV: A Uses and Gratifications 
+
+Approach, accessed March 9, 2026, 
+https://journals.sfu.ca/ijitls/index.php/ijitls/article/view/69/pdf 
+
+18. Effects of televised user-generated comments on cognitive processing, social 
+
+presence, and viewing e - TRACE: Tennessee, accessed March 9, 2026, 
+https://trace.tennessee.edu/cgi/viewcontent.cgi?article=5134&context=utk_graddi
+ss 
+
+19. Social TV and audience engagement: investigating the relationship between 
+Facebook engagement and TV performance of The Voice (USA) - Emerald 
+Publishing, accessed March 9, 2026, 
+https://www.emerald.com/oir/article/47/3/453/317693/Social-TV-and-audience-en
+gagement-investigating 
+
+20. Full article: Motivations for social TV engagement among Egyptian audiences, 
+
+accessed March 9, 2026, 
+https://www.tandfonline.com/doi/full/10.1080/23311886.2025.2551094 
+
+21. How Live Streaming Interactions and Their Visual Stimuli Affect Users' Sustained 
+Engagement Behaviour—A Comparative Experiment Using Live and Virtual Live 
+Streaming - MDPI, accessed March 9, 2026, 
+https://www.mdpi.com/2071-1050/14/14/8907 
+
+22. Effects of second-screen viewing and task relevance on cognitive load a - 
+
+Radboud Repository, accessed March 9, 2026, 
+https://repository.ubn.ru.nl/bitstream/handle/2066/131675/1/131675.pdf 
+23. The Influence of the Perceived Hedonic vs. Utilitarian Product Type on 
+
+Consumers' Brand Engagement on Social TV - Economics and Finance Research, 
+accessed March 9, 2026, 
+https://ideas.repec.org/a/eee/jbrese/v196y2025ics0148296325000803.html 
+24. Social media trends 2025: Demure deinfluencing, Reddit's rise, & the axing of X - 
+
+DEPT®, accessed March 9, 2026, 
+https://www.deptagency.com/insight/social-media-trends-2025/ 
+
+25. Top 8 Reddit Trends To Explore and Watch in 2025 | Sprinklr, accessed March 9, 
+
+2026, https://www.sprinklr.com/blog/reddit-trends/ 
+
+26. The Biggest Social Media Shifts Happening Right Now (Q4 2025 Edition) - Reddit, 
+
+accessed March 9, 2026, 
+https://www.reddit.com/r/DigitalMarketing/comments/1p8xklh/the_biggest_social
+_media_shifts_happening_right/ 
+
+27. Media use, attention, mental health and academic performance among 8 to 12 
+
+year old children - PMC, accessed March 9, 2026, 
+https://pmc.ncbi.nlm.nih.gov/articles/PMC8598050/ 
+
+28. Media Multitasking: A Bibliometric Approach and ... - Frontiers, accessed March 9, 
+
+2026, 
+
+https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2021.62364
+3/full 
+
+29. Media Multitasking and Cognitive, Psychological, Neural, and Learning 
+
+Differences - PMC, accessed March 9, 2026, 
+https://pmc.ncbi.nlm.nih.gov/articles/PMC5658797/ 
+
+30. Media multitasking, depression, and anxiety of college students: Serial mediating 
+effects of attention control and negative information attentional bias - Frontiers, 
+accessed March 9, 2026, 
+https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2022.989201
+/full 
+
+31. Multi-Screen Video Advertising: Best Practices For 2025 - New York Interconnect, 
+
+accessed March 9, 2026, 
+https://www.nyinterconnect.com/discover/news-notes/multi-screen-video-advert
+ising-best-practices-for-2025/ 
+
+32. New Mediaocean Report Reveals 2025 Advertising Trends: Generative AI and 
+
+Automation Lead Marketing Evolution, accessed March 9, 2026, 
+https://www.mediaocean.com/press-releases/2025/01/13/advertising-outlook-rep
+ort 
+
+33. Turn Views Into Purchases With YouTube Shoppable CTV Ads - Strike Social, 
+
+accessed March 9, 2026, 
+https://strikesocial.com/blog/youtube-shoppable-ctv-ads/ 
+
+34. The Evolution of Interactive TV: From Early Experiments to Personalized 
+
+Streaming, accessed March 9, 2026, 
+https://www.broadpeak.io/the-evolution-of-interactive-tv/ 
+
+35. How to Advertise on Hulu in 2025: Costs, Ad Types, and Strategy Tips - Untitled 
+
+AI, accessed March 9, 2026, https://getuntitled.ai/blog/how-to-advertise-on-hulu/ 
+36. Netflix Advertising: Formats, Costs & Strategy (2026) - AI Digital, accessed March 
+
+9, 2026, https://www.aidigital.com/blog/netflix-advertising 
+
+37. Disney, BrightLine level up interactive CTV ad partnership - StreamTV Insider, 
+
+accessed March 9, 2026, 
+https://www.streamtvinsider.com/advertising/disney-brightline-level-interactive-c
+tv-ad-partnership 
+
+38. Hulu Becomes Global General Entertainment Brand on Disney+ Beginning 
+
+October 8, accessed March 9, 2026, 
+https://thewaltdisneycompany.com/news/hulu-global-brand-disney-plus/ 
+39. Disney Expands Pact With Brightline For Interactive Streaming Advertising, 
+
+accessed March 9, 2026, 
+https://www.mediaplaynews.com/disney-expands-pact-with-brightline-for-intera
+ctive-streaming-advertising/ 
+
+40. Netflix just announced 5 big changes for the streaming service — here's all the 
+
+new features, accessed March 9, 2026, 
+https://www.tomsguide.com/entertainment/netflix/netflix-just-announced-5-big-c
+hanges-for-the-streaming-service-heres-all-the-new-features 
+
+41. Disney Plus just removed one of its best friends and family-focused features - 
+
+TechRadar, accessed March 9, 2026, 
+
+https://www.techradar.com/streaming/disney-plus-just-removed-one-of-its-best
+-friends-and-family-focused-features 
+
+42. What is Netflix party How to use it | by Teleparty Extension - Medium, accessed 
+
+March 9, 2026, 
+https://medium.com/@teleparty6/what-is-netflix-party-how-to-use-it-92ac3b328
+10e 
+
+43. Neal Mohan's YouTube predictions for 2025 - Think with Google, accessed March 
+
+9, 2026, 
+https://business.google.com/en-all/think/search-and-video/2025-youtube-predict
+ions-neal-mohan/ 
+
+44. YouTube Screen Time Statistics 2026: 48.7 Min/Day Average [Updated] - Blank 
+
+Spaces, accessed March 9, 2026, 
+https://www.blankspaces.app/blog/youtube-screen-time-statistics 
+
+45. Movies and Entertainment Market Size, Report, Trends By 2035, accessed March 
+
+9, 2026, 
+https://www.marketreportsworld.com/market-reports/movies-and-entertainmen
+t-market-14715430 
+
+46. From Tamagotchi to AI Companions: The Evolution of Interactive Robots and the 
+
+Future of Modular Companion Systems, accessed March 9, 2026, 
+https://a-bots.com/blog/companion-robot-control-app 
+
+47. Consumer Trends in Adventure Film and TV Show Market 2026-2034, accessed 
+
+March 9, 2026, 
+https://www.datainsightsmarket.com/reports/adventure-film-and-tv-show-14364
+04 
+
+48. Multi Screen Advertising Market Size | CAGR of 21.3%, accessed March 9, 2026, 
+
+https://market.us/report/multi-screen-advertising-market/ 
+
+49. What AI could mean for film and TV production and the industry's future - 
+
+McKinsey, accessed March 9, 2026, 
+https://www.mckinsey.com/industries/technology-media-and-telecommunication
+s/our-insights/what-ai-could-mean-for-film-and-tv-production-and-the-industry
+s-future 
+
+50. Media Industry Signals Shaping Growth in 2026 | Accenture, accessed March 9, 
+
+2026, 
+https://www.accenture.com/us-en/insights/communications-media/reinvent-for-
+growth 
+
+51. The future of video entertainment: Immersive, gamified, and diverse - McKinsey, 
+
+accessed March 9, 2026, 
+https://www.mckinsey.com/~/media/mckinsey/featured%20insights/the%20next%
+20normal/the%20future%20of%20video%20entertainment/the-next-normal-the
+-future-of-video-entertainment.pdf 
+
+52. Technology, Media & Telecommunications Insights | McKinsey & Company, 
+
+accessed March 9, 2026, 
+https://www.mckinsey.com/industries/technology-media-and-telecommunication
+s/our-insights 
+
+
